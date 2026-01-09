@@ -1,0 +1,34 @@
+/* Intro / Flyer Page */
+.intro-body {
+    background: linear-gradient(to right, #3498db, #2c3e50);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.intro-box {
+    background: white;
+    padding: 40px;
+    text-align: center;
+    width: 400px;
+    border-radius: 10px;
+}
+
+.intro-box h1 {
+    color: #2c3e50;
+}
+
+.intro-box p {
+    color: #555;
+}
+
+.intro-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #3498db;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
